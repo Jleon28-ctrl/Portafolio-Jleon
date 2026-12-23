@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Konga Next'; /* Este es el nombre que usarás para llamarla */
+    src: url('./assets/fonts/Konga-Next.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root{
+    --primary-color: #38B176;
+    --secondary-color: #FFFCFC;
+}
